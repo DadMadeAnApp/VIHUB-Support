@@ -21,6 +21,6 @@ An optional one-time thank-you. It unlocks nothing — the whole app is free. Yo
 Purchases are handled by Apple. Request refunds at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 **Privacy.**
-VI Hub collects no personal data. See the [Privacy Policy](privacy-policy).
+VI Hub collects no personal data. See the [Privacy Policy](https://github.com/DadMadeAnApp/VIHUB-Privacy-Policy).
 
 _Last updated: 10 July 2026_
